@@ -1,0 +1,5 @@
+file,status,start_note,end_note,transpose_semitones,min_error_cents,max_error_cents
+reference.wav,PASS,5,10,0,0,10
+up.wav,PASS,5,10,5,0,10
+down.wav,PASS,5,10,-4,0,10
+mistuned.wav,FAIL,5,10,5,65,95
