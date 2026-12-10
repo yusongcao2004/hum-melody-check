@@ -1,5 +1,7 @@
 # hum-melody-check
 
+English · [简体中文](README.zh-CN.md) · [Deutsch](README.de.md)
+
 I use this to check whether a short melody matches a score when I play it in a different key. I wrote a twelve-note score and synthesized four recordings of notes 5 through 10.
 
 ## Try the phrase
